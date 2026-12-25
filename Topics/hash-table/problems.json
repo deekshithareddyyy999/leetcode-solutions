@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-25T17:56:20.585Z",
+  "updatedAt": "2026-12-25T17:57:16.236Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "0001-two-sum/0001-two-sum.py",
           "sha": "82543ab73fc33ad8320dec217d673bf965e6fbc7",
           "lastSyncedAt": "2026-12-25T17:56:20.585Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3020",
+      "title": "Find the Maximum Number of Elements in Subset",
+      "slug": "find-the-maximum-number-of-elements-in-subset",
+      "problemName": "3020-find-the-maximum-number-of-elements-in-subset",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-maximum-number-of-elements-in-subset/",
+      "folderPath": "3020-find-the-maximum-number-of-elements-in-subset/",
+      "readmePath": "3020-find-the-maximum-number-of-elements-in-subset/README.md",
+      "solutions": [
+        {
+          "language": "C#",
+          "extension": ".cs",
+          "filename": "3020-find-the-maximum-number-of-elements-in-subset.cs",
+          "path": "3020-find-the-maximum-number-of-elements-in-subset/3020-find-the-maximum-number-of-elements-in-subset.cs",
+          "sha": "1cfddb23ccf3d7a10fe559ae3fbc51ac0fa68038",
+          "lastSyncedAt": "2026-12-25T17:57:16.236Z"
         }
       ]
     }
