@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-25T17:57:16.236Z",
+  "updatedAt": "2026-12-25T17:57:27.608Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "0001-two-sum/0001-two-sum.py",
           "sha": "82543ab73fc33ad8320dec217d673bf965e6fbc7",
           "lastSyncedAt": "2026-12-25T17:56:20.585Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2144",
+      "title": "Minimum Cost of Buying Candies With Discount",
+      "slug": "minimum-cost-of-buying-candies-with-discount",
+      "problemName": "2144-minimum-cost-of-buying-candies-with-discount",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-of-buying-candies-with-discount/",
+      "folderPath": "2144-minimum-cost-of-buying-candies-with-discount/",
+      "readmePath": "2144-minimum-cost-of-buying-candies-with-discount/README.md",
+      "solutions": [
+        {
+          "language": "C#",
+          "extension": ".cs",
+          "filename": "2144-minimum-cost-of-buying-candies-with-discount.cs",
+          "path": "2144-minimum-cost-of-buying-candies-with-discount/2144-minimum-cost-of-buying-candies-with-discount.cs",
+          "sha": "1fd60d6666c6cad1ff096821be114256ad2a1fec",
+          "lastSyncedAt": "2026-12-25T17:57:27.608Z"
         }
       ]
     },
