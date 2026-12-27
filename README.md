@@ -6,13 +6,13 @@ Leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 2 | 2 | 0 |
+| 5 | 3 | 2 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 1 days | 4 |
+| 1 days | 1 days | 5 |
 
 | Date | Problems |
 | --- | ---: |
@@ -20,19 +20,21 @@ Leetcode
 | 2026-06-27 | 1 |
 | 2026-10-06 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 75% |
-| Greedy | 2 | 50% |
-| Hash Table | 2 | 50% |
-| Bracket Sequences | 1 | 25% |
-| Enumeration | 1 | 25% |
-| Sorting | 1 | 25% |
-| Stack | 1 | 25% |
-| String | 1 | 25% |
+| Array | 3 | 60% |
+| Greedy | 2 | 40% |
+| Hash Table | 2 | 40% |
+| String | 2 | 40% |
+| Bracket Sequences | 1 | 20% |
+| Enumeration | 1 | 20% |
+| Sorting | 1 | 20% |
+| Stack | 1 | 20% |
+| Two Pointers | 1 | 20% |
 
 ## Topics
 
@@ -45,5 +47,6 @@ Leetcode
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 1 |
+| [String](Topics/string/) | 2 |
+| [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
