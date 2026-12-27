@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-25T17:56:55.238Z",
+  "updatedAt": "2026-12-27T17:53:08.344Z",
   "problems": [
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0344-reverse-string.py",
+          "path": "0344-reverse-string/0344-reverse-string.py",
+          "sha": "1d4fa09637e90feb7e9d0a1da56074819588033b",
+          "lastSyncedAt": "2026-12-27T17:53:08.344Z"
+        }
+      ]
+    },
     {
       "frontendId": "921",
       "title": "Minimum Add to Make Parentheses Valid",
