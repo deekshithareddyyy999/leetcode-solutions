@@ -6,7 +6,7 @@ Leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 5 | 3 | 0 |
+| 9 | 6 | 3 | 0 |
 
 ## Activity
 
@@ -22,28 +22,28 @@ Leetcode
 | 2026-12-25 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
-| 2026-12-29 | 1 |
+| 2026-12-29 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 5 | 63% |
-| Hash Table | 4 | 50% |
-| Sorting | 3 | 38% |
-| String | 3 | 38% |
-| Boyer–Moore Majority Vote Algorithm | 2 | 25% |
-| Counting | 2 | 25% |
-| Greedy | 2 | 25% |
-| Two Pointers | 2 | 25% |
-| Bracket Sequences | 1 | 13% |
-| Divide and Conquer | 1 | 13% |
+| Array | 6 | 67% |
+| Hash Table | 4 | 44% |
+| Sorting | 3 | 33% |
+| String | 3 | 33% |
+| Two Pointers | 3 | 33% |
+| Boyer–Moore Majority Vote Algorithm | 2 | 22% |
+| Counting | 2 | 22% |
+| Greedy | 2 | 22% |
+| Bracket Sequences | 1 | 11% |
+| Divide and Conquer | 1 | 11% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 5 |
+| [Array](Topics/array/) | 6 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Counting](Topics/counting/) | 2 |
@@ -54,5 +54,5 @@ Leetcode
 | [Sorting](Topics/sorting/) | 3 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 2 |
+| [Two Pointers](Topics/two-pointers/) | 3 |
 <!---LeetHub Summary End-->
