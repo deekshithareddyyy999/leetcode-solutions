@@ -6,13 +6,13 @@ Leetcode
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 7 | 4 | 3 | 0 |
+| 8 | 5 | 3 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 6 |
+| 3 days | 3 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,21 +22,22 @@ Leetcode
 | 2026-12-25 | 1 |
 | 2026-12-27 | 1 |
 | 2026-12-28 | 2 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 5 | 71% |
-| Hash Table | 4 | 57% |
-| Sorting | 3 | 43% |
-| Boyer–Moore Majority Vote Algorithm | 2 | 29% |
-| Counting | 2 | 29% |
-| Greedy | 2 | 29% |
-| String | 2 | 29% |
-| Bracket Sequences | 1 | 14% |
-| Divide and Conquer | 1 | 14% |
-| Enumeration | 1 | 14% |
+| Array | 5 | 63% |
+| Hash Table | 4 | 50% |
+| Sorting | 3 | 38% |
+| String | 3 | 38% |
+| Boyer–Moore Majority Vote Algorithm | 2 | 25% |
+| Counting | 2 | 25% |
+| Greedy | 2 | 25% |
+| Two Pointers | 2 | 25% |
+| Bracket Sequences | 1 | 13% |
+| Divide and Conquer | 1 | 13% |
 
 ## Topics
 
@@ -52,6 +53,6 @@ Leetcode
 | [Hash Table](Topics/hash-table/) | 4 |
 | [Sorting](Topics/sorting/) | 3 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 1 |
+| [String](Topics/string/) | 3 |
+| [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
