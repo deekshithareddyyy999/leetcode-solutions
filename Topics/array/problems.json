@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2027-01-01T17:37:13.051Z",
+  "updatedAt": "2027-01-01T17:37:40.783Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "0229-majority-element-ii/0229-majority-element-ii.py",
           "sha": "3af9d965cd64610b9c644492a5466211f487caa1",
           "lastSyncedAt": "2026-12-28T18:28:14.029Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "0643-maximum-average-subarray-i/",
+      "readmePath": "0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0643-maximum-average-subarray-i.py",
+          "path": "0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.py",
+          "sha": "e98f106f951f441ab9fc5ceed2fa60e42de77cb2",
+          "lastSyncedAt": "2027-01-01T17:37:40.783Z"
         }
       ]
     },
